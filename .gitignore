@@ -1,0 +1,19 @@
+# Local credentials
+.env
+.env.*
+!.env.example
+
+# Python and test runs
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local editor and temporary output
+*~
+*.swp
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
